@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Carrito de compras</title>
+    <script>
+        function validarFormulario() {
+            var cantidad = document.forms["formCarrito"]["cantidad"].value;
+            if (cantidad <= 0) {
+                alert("La cantidad debe ser mayor que 0");
+                return false;
+            }
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <h2>Agregar al Carrito</h2>
+    <form name="formCarrito" action="procesar_carrito.php" method="POST" onsubmit="return validarFormulario()">
+        <label>ID Usuario:</label><br>
+        <input type="number" name="id_usuario" required><br><br>
+
+        <label>ID Libro:</label><br>
+        <input type="number" name="id_libro" required><br><br>
+
+        <label>Cantidad:</label><br>
+        <input type="number" name="cantidad" required><br><br>
+
+        <input type="submit" value="Agregar al Carrito">
+    </form>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de Libro</title>
+</head>
+<body>
+  <h2>Formulario de Registro de Libro</h2>
+  <form action="registro_libro.php" method="POST">
+    <label for="titulo">Título del libro:</label><br>
+    <input type="text" id="titulo" name="titulo" required><br>
+
+    <label for="autor">Autor:</label><br>
+    <input type="text" id="autor" name="autor" required><br>
+
+    <label for="anio">Año de publicación:</label><br>
+    <input type="number" id="anio" name="anio" required><br>
+
+    <input type="submit" value="Registrar Libro">
+  </form>
+</body>
+</html>
